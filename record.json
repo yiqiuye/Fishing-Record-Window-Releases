@@ -1,12 +1,11 @@
 {
   "edition": "record",
-  "version": "1.1.31",
-  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Fishing-Record-Window-1.1.31.jar",
-  "sha256": "a5de3f87eea95a4aacb72b877eae9595c8f6feab502b38e490f5832cc5c74d73",
-  "changelog": "新增“只记录 QTE 类型”开关，默认关闭；“显示内容”新增“QTE耗时与结果”，默认关闭",
+  "version": "1.1.32",
+  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Fishing-Record-Window-1.1.32.jar",
+  "sha256": "7746da51c41f675bc1db961b3167a2b4362b3dd338722e06a5b49b2ab1f609d0",
+  "changelog": "修复记录窗口隐藏后不再记录的问题",
   "changes": [
-    "新增“只记录 QTE 类型”开关，默认关闭",
-    "“显示内容”新增“QTE耗时与结果”，默认关闭"
+    "修复记录窗口隐藏后不再记录的问题"
   ],
   "releases": [
     {
@@ -106,6 +105,12 @@
       "changes": [
         "新增“只记录 QTE 类型”开关，默认关闭",
         "“显示内容”新增“QTE耗时与结果”，默认关闭"
+      ]
+    },
+    {
+      "version": "1.1.32",
+      "changes": [
+        "修复记录窗口隐藏后不再记录的问题"
       ]
     }
   ]

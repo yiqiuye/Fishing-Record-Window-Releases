@@ -1,11 +1,11 @@
 {
   "edition": "record",
-  "version": "1.1.32",
-  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Fishing-Record-Window-1.1.32.jar",
-  "sha256": "7746da51c41f675bc1db961b3167a2b4362b3dd338722e06a5b49b2ab1f609d0",
-  "changelog": "修复记录窗口隐藏后不再记录的问题",
+  "version": "1.1.33",
+  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Fishing-Record-Window-1.1.33.jar",
+  "sha256": "7f30903996d3f02af649b58d52aa8cb1133d2675a14966fe18792f23c332a5fa",
+  "changelog": "这次一定一定一定要更新，重要的事说三遍，点更新！点更新！点更新！",
   "changes": [
-    "修复记录窗口隐藏后不再记录的问题"
+    "这次一定一定一定要更新，重要的事说三遍，点更新！点更新！点更新！"
   ],
   "releases": [
     {
@@ -111,6 +111,12 @@
       "version": "1.1.32",
       "changes": [
         "修复记录窗口隐藏后不再记录的问题"
+      ]
+    },
+    {
+      "version": "1.1.33",
+      "changes": [
+        "这次一定一定一定要更新，重要的事说三遍，点更新！点更新！点更新！"
       ]
     }
   ]
